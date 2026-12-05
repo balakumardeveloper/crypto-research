@@ -2,7 +2,7 @@
 
 A mini **CoinGecko-style crypto research app**: a Flutter mobile client backed by a small Node.js API that proxies CoinGecko, caches responses and stores each device's watchlist.
 
-> Android build: **[Download the APK](https://github.com/balakumardeveloper/crypto-research/releases)** · Backend: `https://balakumardeveloper.onrender.com/api/health`
+> Android build: **[Download the APK](https://github.com/balakumardeveloper/crypto-research/releases)** · Backend: `https://crypto-research-api-i0mk.onrender.com/api/health`
 
 ## Screenshots
 
