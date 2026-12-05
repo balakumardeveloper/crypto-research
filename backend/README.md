@@ -70,7 +70,7 @@ backend/
    - **Build Command:** `npm install`
    - **Start Command:** `npm start`
    - **Instance type:** Free
-4. After the deploy finishes, open `https://<your-service>.onrender.com/api/coins?perPage=5` to check it.
+4. After the deploy finishes, open `https://balakumardeveloper.onrender.com/api/coins?perPage=5` to check it.
 
 Notes for the free tier:
 
@@ -84,4 +84,4 @@ Notes for the free tier:
 | Android emulator | `http://10.0.2.2:3000` |
 | iOS simulator | `http://localhost:3000` |
 | Real phone, same Wi-Fi | `http://<laptop-ip>:3000` |
-| Deployed backend | `https://<your-service>.onrender.com` |
+| Deployed backend | `https://balakumardeveloper.onrender.com` |
