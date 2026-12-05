@@ -2,7 +2,7 @@
 
 A mini **CoinGecko-style crypto research app**: a Flutter mobile client backed by a small Node.js API that proxies CoinGecko, caches responses and stores each device's watchlist.
 
-> Android build: **[Download the APK](https://github.com/balakumardeveloper/crypto-research-app/releases)** · Backend: `https://<your-backend>.onrender.com/api/health`
+> Android build: **[Download the APK](https://github.com/balakumardeveloper/crypto-research-app/releases)** · Backend: `https://balakumardeveloper.onrender.com/api/health`
 
 ## Screenshots
 
@@ -97,13 +97,13 @@ The app needs to know where the backend is:
 | Android emulator | `flutter run` (uses `http://10.0.2.2:3000` by default) |
 | iOS simulator | `flutter run --dart-define=API_BASE_URL=http://localhost:3000` |
 | Real phone on the same Wi-Fi | `flutter run --dart-define=API_BASE_URL=http://<laptop-ip>:3000` |
-| Deployed backend | `flutter run --dart-define=API_BASE_URL=https://<your-backend>.onrender.com` |
+| Deployed backend | `flutter run --dart-define=API_BASE_URL=https://balakumardeveloper.onrender.com` |
 
 ### 3. Build a release APK
 
 ```bash
 cd app
-flutter build apk --release --dart-define=API_BASE_URL=https://<your-backend>.onrender.com
+flutter build apk --release --dart-define=API_BASE_URL=https://balakumardeveloper.onrender.com
 ```
 
 The file is created at `app/build/app/outputs/flutter-apk/app-release.apk`.
@@ -141,4 +141,4 @@ More backend details (environment variables, deployment): see [backend/README.md
 
 ## Author
 
-Built by Balakumar V · [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+Built by Balakumar V · [GitHub](https://github.com/balakumardeveloper) · [LinkedIn](https://www.linkedin.com/in/balakumar--v)
