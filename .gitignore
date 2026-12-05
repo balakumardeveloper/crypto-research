@@ -1,0 +1,14 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/data/watchlist.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build outputs (the Flutter project also has its own .gitignore)
+*.apk
+*.aab
