@@ -97,13 +97,13 @@ The app needs to know where the backend is:
 | Android emulator | `flutter run` (uses `http://10.0.2.2:3000` by default) |
 | iOS simulator | `flutter run --dart-define=API_BASE_URL=http://localhost:3000` |
 | Real phone on the same Wi-Fi | `flutter run --dart-define=API_BASE_URL=http://<laptop-ip>:3000` |
-| Deployed backend | `flutter run --dart-define=API_BASE_URL=https://balakumardeveloper.onrender.com` |
+| Deployed backend | `flutter run --dart-define=API_BASE_URL=https://crypto-research-api-i0mk.onrender.com.onrender.com` |
 
 ### 3. Build a release APK
 
 ```bash
 cd app
-flutter build apk --release --dart-define=API_BASE_URL=https://balakumardeveloper.onrender.com
+flutter build apk --release --dart-define=API_BASE_URL=https://crypto-research-api-i0mk.onrender.com.onrender.com
 ```
 
 The file is created at `app/build/app/outputs/flutter-apk/app-release.apk`.
