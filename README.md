@@ -4,6 +4,12 @@ A mini **CoinGecko-style crypto research app**: a Flutter mobile client backed b
 
 > **Live backend (Render):** [`https://crypto-research-api-i0mk.onrender.com/api/health`](https://crypto-research-api-i0mk.onrender.com/api/health)
 
+## Screenshots
+
+| Market | Coin details | Market stats | Watchlist |
+|---|---|---|---|
+| <img src="docs/screenshots/market.png" width="200"> | <img src="docs/screenshots/details.png" width="200"> | <img src="docs/screenshots/stats.png" width="200"> | <img src="docs/screenshots/watchlist.png" width="200"> |
+
 ## Features
 
 - **Market list**: price, 24h change, market cap, 7-day sparkline, infinite-scroll pagination
